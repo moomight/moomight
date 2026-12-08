@@ -1,5 +1,5 @@
 - Hi, I'm Ying Chang 👋
-- I'm currently a CS PhD student at University of Chinese Academy of Sciences (supervised by Lun Hu), and was previously a Research Intern @ MSRA (mentored by Jiahang Xu).
+- I'm currently a CS PhD student at University of Chinese Academy of Sciences (supervised by Lun Hu), and was previously a Research Intern @ MSRA (mentored by Jiahang Xu and Xuan Feng).
 - I'm interested in LLMs and Agentic AI (including agent optimization and recursive self-improvement), as well as AI4S (especially in medicine and bioinformatics).
 - Check out my [personal homepage](https://moomight.github.io/) for more about my publications and experience.
 - Always open to research discussions and collaborations. Reach me at changying23@mails.ucas.ac.cn or moomight@qq.com.
